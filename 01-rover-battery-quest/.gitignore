@@ -1,0 +1,14 @@
+```gitignore
+# macOS
+.DS_Store
+
+# Compiled programs
+*.o
+*.out
+*.dSYM/
+
+# Rover executable
+01-rover-battery-quest/rover
+
+# VS Code local settings
+.vscode/
